@@ -1,0 +1,5 @@
+Welcome to the vampire_sim wiki!  This program simulates the growth of sorcerous vampires in my Twin Worlds FRP campaign on <http://twin-worlds.obsidianportal.com>.  The first vampire, Halan of Gimirrai, was created by a sorcerous ritual some 389 yeaers ago: periodically he manages to win the trust of an apprentice and convinces him or her to let Halan ritually murder him or her in hopes of surviving as a new vampire.  (Think of the process as akin to that employed by Chancellor Palpatine to seduce young Anakin to the Dark Side of the Force...)
+
+When properly performed the ritual does indeed produce a new vampire, but if the master fails, the candidate is dead, and theoretically could be resurrected (although few gods would do the favour for a sorceror.), while if the master fumbles the performance, the candidate is utterly destroyed--"morts, bannis, egarez" as Nostradamus said in C10:Q79.
+
+I simulate this process with a binary tree of vampires: the candidates lucky enough(?) to find a master to convert them will probably survive as vampires and go on to found lines of their own
